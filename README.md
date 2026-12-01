@@ -15,9 +15,10 @@
 
 ```
 .
-├── README.md                       # 本文件：总览与索引
+├── README.md                       # 本文件：总览、安装、自动更新
+├── CHANGELOG.md                    # 版本变更记录
 ├── docs/
-│   └── 脚本清单.md                  # 详细说明文档（含源码链接）
+│   └── 脚本清单.md                  # 每个脚本的详细说明（含源码链接）
 ├── bilibili/                       # B 站相关
 │   └── bilibili-player-speed-buttons.user.js
 └── audio/                          # 音频 / 音量相关
@@ -29,10 +30,30 @@
 ## 安装
 
 1. 浏览器装 **Tampermonkey**（或 Violentmonkey）
-2. 点开上表的源码链接 → 点右上角 **Raw** → Tampermonkey 会自动弹出安装页
-3. 确认安装，刷新目标页面生效
+2. 点下表「安装」链接 → 页面右上角点 **Raw** → Tampermonkey 自动弹出安装页 → 确认
+3. 刷新目标页面生效
 
-> 本仓库是**私有**仓库，Raw 链接需要登录 GitHub 才能访问；分享给别人时请单独发包或改公开。
+| 脚本 | 安装（Raw） |
+| --- | --- |
+| B站播放器 快进快退按钮 + 自定义快捷键步长 | [安装](https://raw.githubusercontent.com/yuanbin3136/picked-up-plugins/main/bilibili/bilibili-player-speed-buttons.user.js) |
+| 网页音量独立控制与放大（边缘自动收纳 · 带电平检测） | [安装](https://raw.githubusercontent.com/yuanbin3136/picked-up-plugins/main/audio/web-page-volume-control.user.js) |
+
+## 自动更新
+
+两个脚本头部都已声明 `@updateURL` / `@downloadURL`，Tampermonkey 会定时拉取并比对版本号，有新版本时弹窗提示安装。
+
+- **检查频率**：默认 24 小时。Tampermonkey 设置 → 通用 → 「检查更新」可改为每小时
+- **手动检查**：Tampermonkey 面板 → 已安装脚本 → 右上角「检查更新」
+- **版本号规则**：功能变更 `+0.1`，修 bug `+0.0.1`，见 [CHANGELOG.md](./CHANGELOG.md)
+
+> ⚠️ **改脚本必须递增 `@version`**，否则 Tampermonkey 认为没有新版本，推了也不会更新。
+>
+> ⚠️ 若你装过加入 `@updateURL` **之前**的旧副本，需要手动重装一次——更新地址写在已安装脚本的元数据里，旧副本里没有这个字段。
+
+## 免责
+
+- 两个脚本均不含账号、密钥等敏感信息，提交前会做一次扫描。
+- 脚本会操作页面 DOM，请在测试环境验证后再用于生产页面。
 
 ## 说明
 

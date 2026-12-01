@@ -4,6 +4,8 @@
 // @version      4.4
 // @description  独立调节网页音频；靠近边缘自动收纳约80%，鼠标悬停滑出展开。位置/吸附方向全局持久化，音量每次打开恢复默认值。按钮右上角缺角设计。【4.0】实时电平检测：RMS/峰值 dBFS 读数、霓虹电平条、15 秒走势图；跨域资源与 DRM 自动跳过，接管失败支持标签页捕获兜底。【4.2】过载自动降音（多级规则）+「检测到爆音」动画气泡；可选「一直检测」或「播放开始后 N 秒内」。【4.3】按比例降：降到当前音量的 75% / 50%。【4.4】定档改为看「这次过载事件里最高冲到多少」，顶到 0dB 就按 0dB 那条处理，不再被 -5dB 档抢先。
 // @author       shayne.X-ai
+// @updateURL    https://raw.githubusercontent.com/yuanbin3136/picked-up-plugins/main/audio/web-page-volume-control.user.js
+// @downloadURL  https://raw.githubusercontent.com/yuanbin3136/picked-up-plugins/main/audio/web-page-volume-control.user.js
 // @match        *://*/*
 // @grant        GM_setValue
 // @grant        GM_getValue

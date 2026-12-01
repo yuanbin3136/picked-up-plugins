@@ -3,7 +3,7 @@
 // @namespace    http://tampermonkey.net/
 // @version      1.2
 // @description  在B站播放页底部控制栏正中间添加快进/快退按钮，支持自定义前进/后退秒数，同步方向键快捷键，尺寸可一键调节；长按按钮 2 秒可左右拖动位置并自动记忆
-// @author       文心
+// @author       shayne.X-ai
 // @match        *://*.bilibili.com/video/*
 // @match        *://*.bilibili.com/bangumi/play/*
 // @match        *://*.bilibili.com/list/*

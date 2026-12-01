@@ -6,10 +6,16 @@
 
 | 脚本 | 分类 | 版本 | 适用站点 | 源码 |
 | --- | --- | --- | --- | --- |
-| B站播放器 快进快退按钮 + 自定义快捷键步长 | B 站 | 1.2 | `bilibili.com` 播放页 | [bilibili/bilibili-player-speed-buttons.user.js](./bilibili/bilibili-player-speed-buttons.user.js) |
+| B站播放器 快进快退按钮 + 自定义快捷键步长 | B 站 | 1.3 | `bilibili.com` 播放页 | [bilibili/bilibili-player-speed-buttons.user.js](./bilibili/bilibili-player-speed-buttons.user.js) |
 | 网页音量独立控制与放大（边缘自动收纳 · 带电平检测） | 音频 | 4.4 | 全站 | [audio/web-page-volume-control.user.js](./audio/web-page-volume-control.user.js) |
 
 每个脚本的功能细节、可调参数、更新记录，见 **[docs/脚本清单.md](./docs/脚本清单.md)**。
+
+## 效果预览
+
+**网页音量独立控制与放大** —— `[VOL_BOOST]` 面板：滑杆实时显示百分比，`50%`–`300%` 预设档一键切换；下方 LEVEL 电平表可切 RMS / 峰值读数，右下角 `ALL` / `TAB` 切换监听范围，底部为 15 秒走势图。
+
+![网页音量控制面板](./docs/images/web-page-volume-control.png)
 
 ## 目录结构
 
@@ -18,7 +24,9 @@
 ├── README.md                       # 本文件：总览、安装、自动更新
 ├── CHANGELOG.md                    # 版本变更记录
 ├── docs/
-│   └── 脚本清单.md                  # 每个脚本的详细说明（含源码链接）
+│   ├── 脚本清单.md                  # 每个脚本的详细说明（含源码链接）
+│   └── images/                     # 文档配图
+│       └── web-page-volume-control.png
 ├── bilibili/                       # B 站相关
 │   └── bilibili-player-speed-buttons.user.js
 └── audio/                          # 音频 / 音量相关
@@ -50,17 +58,13 @@
 >
 > ⚠️ 若你装过加入 `@updateURL` **之前**的旧副本，需要手动重装一次——更新地址写在已安装脚本的元数据里，旧副本里没有这个字段。
 
-## 免责
-
-- 两个脚本均不含账号、密钥等敏感信息，提交前会做一次扫描。
-- 脚本会操作页面 DOM，请在测试环境验证后再用于生产页面。
-
 ## 说明
 
 - 每个脚本尽量自包含，能直接跑，不依赖私有环境。
 - 部分代码来自公开仓库或他人分享，仅作学习与参考用途；如涉及版权，请联系删除。
 - 不保证每个都能用，测试环境各异，能跑就是缘分。
 - 脚本内不含任何账号、密钥等敏感信息，提交前会做一次扫描。
+- 脚本会操作页面 DOM，请先在测试环境验证，再用于生产页面。
 
 ## 使用
 

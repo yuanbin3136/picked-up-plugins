@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         B站播放器 快进快退按钮+自定义快捷键步长
 // @namespace    http://tampermonkey.net/
-// @version      1.2
-// @description  在B站播放页底部控制栏正中间添加快进/快退按钮，支持自定义前进/后退秒数，同步方向键快捷键，尺寸可一键调节；长按按钮 2 秒可左右拖动位置并自动记忆
+// @version      1.3
+// @description  在B站播放页底部控制栏正中间添加快进/快退按钮，支持自定义前进/后退秒数，同步方向键快捷键，尺寸可一键调节；长按按钮 0.5 秒可左右拖动位置并自动记忆
 // @author       shayne.X-ai
 // @updateURL    https://raw.githubusercontent.com/yuanbin3136/picked-up-plugins/main/bilibili/bilibili-player-speed-buttons.user.js
 // @downloadURL  https://raw.githubusercontent.com/yuanbin3136/picked-up-plugins/main/bilibili/bilibili-player-speed-buttons.user.js
@@ -44,14 +44,14 @@
     /* ================================================
        ⚙️ 步长配置（可通过油猴菜单随时修改，自动保存）
     ================================================ */
-    let backSeconds = GM_getValue('backSeconds', 5);
-    let forwSeconds = GM_getValue('forwSeconds', 10);
+    let backSeconds = GM_getValue('backSeconds', 3);
+    let forwSeconds = GM_getValue('forwSeconds', 4);
 
     /* ================================================
-       🖱️ 长按拖动配置（长按 2 秒后可左右拖动，位置自动保存）
+       🖱️ 长按拖动配置（长按 0.5 秒后可左右拖动，位置自动保存）
     ================================================ */
     const DRAG_CONFIG = {
-        longPressMs: 2000,          // 长按多久进入拖动模式
+        longPressMs: 500,          // 长按多久进入拖动模式
         saveKey: 'seekBtnOffsetX',  // 位置存储键
         minGap: 8,                  // 按钮与边界的最小留白
     };

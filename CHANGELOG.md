@@ -10,6 +10,12 @@
 
 > `bilibili/bilibili-player-speed-buttons.user.js`
 
+### 1.3 — 2026-12-01
+
+- 默认步长改为 **快退 3 秒 / 快进 4 秒**（原为 5 秒 / 10 秒）
+- 进入拖动模式的长按时长由 `2000ms` 缩短至 **`500ms`**，拖动入口更顺手
+- 同步更新 `@description` 与内部注释中的时长描述，避免与代码实际行为不一致
+
 ### 1.2 — 未记录日期
 
 - 按钮尺寸、间距、图标粗细、透明度全部收进顶部 `UI_CONFIG`，改样式不用翻代码
@@ -61,5 +67,6 @@
 
 ### 仓库侧变更
 
+- 2026-12-01：README 与 `docs/脚本清单.md` 补充效果图 `docs/images/web-page-volume-control.png`
 - 2026-12-01：补充 `@updateURL` / `@downloadURL`，支持自动更新
 - 2026-12-01：文件从中文长名改名，移入 `audio/` 目录

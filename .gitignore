@@ -1,0 +1,35 @@
+# 依赖
+node_modules/
+bower_components/
+jspm_packages/
+
+# 构建产物
+dist/
+build/
+*.min.js.map
+
+# 日志
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 环境与密钥（重要：不要提交）
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 缓存
+.cache/
+.temp/
+tmp/
